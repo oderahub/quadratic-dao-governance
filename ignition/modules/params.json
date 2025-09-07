@@ -1,0 +1,5 @@
+{
+  "initialSupply": 100000,
+  "treasury": "0x0ba50b9001b2eccd3869cc73c07031dca1e11412",
+  "quorum": 3
+}
