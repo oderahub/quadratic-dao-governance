@@ -113,6 +113,10 @@ contract QuadraticGovernanceVoting {
         return proposals.length;
     }
 
+    function getAllProposal() external view returns(Proposal[] memory) {
+        return proposals;
+    }
+
     /**
      * @dev Square root helper (Babylonian method).
      */
